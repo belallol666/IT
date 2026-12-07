@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}تسجيل الدخول | Smart School IT{% endblock %}{% block auth %}
+<div class="login-layout"><section class="login-info"><div class="login-symbol">S</div><div class="eyebrow">SMART SCHOOL IT PLATFORM</div><h1>إدارة المدرسة<br><span>بذكاء وسهولة</span></h1><p>منصة موحدة لمتابعة أجهزة الكمبيوتر والسويتشات ونقاط الوصول وطلبات الدعم الفني.</p><div class="login-points"><span>✓ إدارة مركزية للأجهزة</span><span>✓ متابعة حالة الاتصال</span><span>✓ تنظيم المباني والأدوار</span></div></section>
+<form class="auth-card" method="post"><div class="auth-kicker">مرحبًا بعودتك</div><h2>تسجيل الدخول</h2><p>أدخل بيانات حسابك المعتمد للمتابعة</p><input type="hidden" name="csrf_token" value="{{csrf_token()}}">
+<label>اسم المستخدم</label><input name="username" required autocomplete="username" placeholder="Username">
+<label>كلمة المرور</label><input name="password" type="password" required autocomplete="current-password" placeholder="••••••••••">
+<button class="primary">دخول إلى النظام <span>←</span></button><small class="hint">يتم الدخول باستخدام حساب النظام، وليس كلمة مرور شبكة Wi-Fi.</small></form></div>{% endblock %}
